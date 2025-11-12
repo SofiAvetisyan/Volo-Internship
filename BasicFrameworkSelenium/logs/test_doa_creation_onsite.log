@@ -1,0 +1,352 @@
+2025-11-12 12:48:13,295 - INFO - === Starting test file: test_doa_creation_onsite.py ===
+2025-11-12 12:48:13,295 - INFO - Initializing Chrome WebDriver
+2025-11-12 12:48:15,888 - INFO - Opened URL: https://app-qa.unv.org/
+2025-11-12 12:48:16,926 - INFO - Found element: Close
+2025-11-12 12:48:17,109 - INFO - Clicked on: Close
+2025-11-12 12:48:18,176 - INFO - Found element: Filters
+2025-11-12 12:48:18,253 - INFO - Clicked on: Filters
+2025-11-12 12:48:18,269 - INFO - Found element: Login button
+2025-11-12 12:48:18,323 - INFO - Clicked on: Login button
+2025-11-12 12:48:20,432 - INFO - Found element: Email field
+2025-11-12 12:48:20,509 - INFO - Typed into Email field: host_entity_25@yopmail.com
+2025-11-12 12:48:20,522 - INFO - Found element: Password field
+2025-11-12 12:48:20,563 - INFO - Typed into Password field: Test1234
+2025-11-12 12:48:20,574 - INFO - Found element: Next button
+2025-11-12 12:48:20,608 - INFO - Clicked on: Next button
+2025-11-12 12:48:20,609 - INFO - Login flow executed successfully.
+2025-11-12 12:48:23,461 - INFO - Found element: DoA button
+2025-11-12 12:48:23,521 - INFO - Clicked on: DoA button
+2025-11-12 12:48:24,551 - INFO - Found element: New Assignment button
+2025-11-12 12:48:24,586 - INFO - Clicked on: New Assignment button
+2025-11-12 12:48:25,676 - INFO - Found element: Press Onsite
+2025-11-12 12:48:25,691 - INFO - Found element: Empty form button
+2025-11-12 12:48:25,887 - INFO - Clicked on: Empty form button
+2025-11-12 12:48:25,905 - INFO - Found element: Title field
+2025-11-12 12:48:26,008 - INFO - Typed into Title field: ZwcCoDT
+2025-11-12 12:48:26,045 - INFO - Found element: Country dropdown
+2025-11-12 12:48:26,138 - INFO - Clicked on: Country dropdown
+2025-11-12 12:48:26,666 - INFO - Found element: Country Armenia
+2025-11-12 12:48:26,778 - INFO - Clicked on: Country Armenia
+2025-11-12 12:48:26,795 - INFO - Found element: Volunteer Category dropdown
+2025-11-12 12:48:26,929 - INFO - Clicked on: Volunteer Category dropdown
+2025-11-12 12:48:27,459 - INFO - Found element: Volunteer Category
+2025-11-12 12:48:27,578 - INFO - Clicked on: Volunteer Category
+2025-11-12 12:48:27,591 - INFO - Found element: Volunteer Category
+2025-11-12 12:48:27,631 - INFO - Clicked on: Volunteer Category
+2025-11-12 12:48:27,645 - INFO - Found element: Number of assignments
+2025-11-12 12:48:27,799 - INFO - Typed into Number of assignments: 1
+2025-11-12 12:48:27,849 - INFO - Found element: Start date calendar
+2025-11-12 12:48:27,942 - INFO - Clicked on: Start date calendar
+2025-11-12 12:48:28,471 - INFO - Found element: Start date
+2025-11-12 12:48:28,584 - INFO - Clicked on: Start date
+2025-11-12 12:48:28,598 - INFO - Found element: Duration in months
+2025-11-12 12:48:28,678 - INFO - Typed into Duration in months: 1
+2025-11-12 12:48:28,697 - INFO - Found element: SDG dropdown
+2025-11-12 12:48:28,776 - INFO - Clicked on: SDG dropdown
+2025-11-12 12:48:28,818 - INFO - Found element: SDG Life below water
+2025-11-12 12:48:28,959 - INFO - Clicked on: SDG Life below water
+2025-11-12 12:48:28,976 - INFO - Found element: Assignment context
+2025-11-12 12:48:29,120 - INFO - Typed into Assignment context: ZwcCoDT
+2025-11-12 12:48:29,176 - INFO - Found element: Task description
+2025-11-12 12:48:29,341 - INFO - Typed into Task description: ZwcCoDT
+2025-11-12 12:48:29,356 - INFO - Found element: Areas of Educational Specialization
+2025-11-12 12:48:29,508 - INFO - Typed into Areas of Educational Specialization: ZwcCoDT
+2025-11-12 12:48:29,523 - INFO - Found element: Relevant experience required
+2025-11-12 12:48:29,636 - INFO - Typed into Relevant experience required: 1
+2025-11-12 12:48:29,654 - INFO - Found element: Required skills and experience
+2025-11-12 12:48:29,799 - INFO - Typed into Required skills and experience: ZwcCoDT
+2025-11-12 12:48:29,836 - INFO - Found element: Area of expertise
+2025-11-12 12:48:29,912 - INFO - Clicked on: Area of expertise
+2025-11-12 12:48:30,439 - INFO - Found element: Area of expertise choosing
+2025-11-12 12:48:30,558 - INFO - Clicked on: Area of expertise choosing
+2025-11-12 12:48:30,576 - INFO - Found element: Required_education /dropdown/
+2025-11-12 12:48:30,615 - INFO - Clicked on: Required_education /dropdown/
+2025-11-12 12:48:31,154 - INFO - Found element: Required_education
+2025-11-12 12:48:31,262 - INFO - Clicked on: Required_education
+2025-11-12 12:48:31,275 - INFO - Found element: Required_education
+2025-11-12 12:48:31,313 - INFO - Clicked on: Required_education
+2025-11-12 12:48:31,327 - INFO - Found element: Add language button
+2025-11-12 12:48:31,402 - INFO - Clicked on: Add language button
+2025-11-12 12:48:31,417 - INFO - Found element: Language dropdown
+2025-11-12 12:48:32,493 - ERROR - Failed to click on Language dropdown | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (942, 323). Other element would receive the click: <div class="p-col-6">...</div>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:48:32,505 - INFO - Found element: Language dropdown
+2025-11-12 12:48:32,537 - INFO - Clicked on: Language dropdown
+2025-11-12 12:48:33,080 - INFO - Found element: Language Armenian W
+2025-11-12 12:48:33,154 - INFO - Clicked on: Language Armenian W
+2025-11-12 12:48:33,171 - INFO - Found element: Language level dropdown
+2025-11-12 12:48:33,222 - INFO - Clicked on: Language level dropdown
+2025-11-12 12:48:33,773 - INFO - Found element: Language level Basic
+2025-11-12 12:48:33,842 - INFO - Clicked on: Language level Basic
+2025-11-12 12:48:33,877 - INFO - Found element: Submit language button
+2025-11-12 12:48:33,973 - INFO - Clicked on: Submit language button
+2025-11-12 12:48:34,010 - INFO - Found element: Continue
+2025-11-12 12:48:34,245 - INFO - Clicked on: Continue
+2025-11-12 12:48:34,259 - INFO - Found element: Competencies and values
+2025-11-12 12:48:34,368 - INFO - Typed into Competencies and values: ZwcCoDT
+2025-11-12 12:48:34,386 - INFO - Found element: Living conditions and other remarks
+2025-11-12 12:48:34,568 - INFO - Typed into Living conditions and other remarks: ZwcCoDT
+2025-11-12 12:48:34,585 - INFO - Found element: Onsite assignments New
+2025-11-12 12:48:34,655 - INFO - Clicked on: Onsite assignments New
+2025-11-12 12:48:34,673 - INFO - Found element: Duty station
+2025-11-12 12:48:35,700 - ERROR - Failed to click on Duty station | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (1252, 402). Other element would receive the click: <label class="p-dropdown-label p-inputtext p-placeholder">...</label>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:48:35,736 - INFO - Found element: Duty station
+2025-11-12 12:48:35,766 - INFO - Clicked on: Duty station
+2025-11-12 12:48:36,290 - INFO - Found element: Duty station choose
+2025-11-12 12:48:36,344 - INFO - Clicked on: Duty station choose
+2025-11-12 12:48:36,360 - INFO - Found element: UN Volunteer reports to
+2025-11-12 12:48:36,406 - INFO - Typed into UN Volunteer reports to: ZwcCoDT
+2025-11-12 12:48:36,419 - INFO - Found element: Hiring manager for this assignment /dropdown/
+2025-11-12 12:48:36,459 - INFO - Clicked on: Hiring manager for this assignment /dropdown/
+2025-11-12 12:48:36,999 - INFO - Found element: Hiring manager for this assignment
+2025-11-12 12:48:37,062 - INFO - Clicked on: Hiring manager for this assignment
+2025-11-12 12:48:37,084 - INFO - Found element: Supervisor /dropdown/
+2025-11-12 12:48:37,123 - INFO - Clicked on: Supervisor /dropdown/
+2025-11-12 12:48:37,667 - INFO - Found element: Supervisor
+2025-11-12 12:48:37,708 - INFO - Clicked on: Supervisor
+2025-11-12 12:48:37,722 - INFO - Found element: Add assignment
+2025-11-12 12:48:37,821 - INFO - Clicked on: Add assignment
+2025-11-12 12:48:37,855 - INFO - Found element: Continue
+2025-11-12 12:48:38,215 - INFO - Clicked on: Continue
+2025-11-12 12:48:38,739 - INFO - Found element: Fully Funded
+2025-11-12 12:48:38,777 - INFO - Clicked on: Fully Funded
+2025-11-12 12:48:38,791 - INFO - Found element: Checkbox
+2025-11-12 12:48:38,854 - INFO - Clicked on: Checkbox
+2025-11-12 12:48:38,867 - INFO - Found element: Submit to UNV
+2025-11-12 12:48:38,914 - INFO - Clicked on: Submit to UNV
+2025-11-12 12:48:39,439 - INFO - Found element: Complete button
+2025-11-12 12:48:39,479 - INFO - Clicked on: Complete button
+2025-11-12 12:48:44,684 - INFO - Found element: Header title
+2025-11-12 12:48:44,708 - INFO - Assignment displayed: Description of assignment (DoA) details
+2025-11-12 12:48:44,708 - INFO - ===== TEST ENDS =====
+2025-11-12 12:48:44,708 - INFO - Test 'test_doa_creation_onsite' completed successfully.
+2025-11-12 12:48:44,709 - INFO - Quitting Chrome WebDriver
+2025-11-12 12:48:47,009 - INFO - === Finished test file: test_doa_creation_onsite.py ===
+2025-11-12 12:54:43,020 - INFO - === Starting test file: test_doa_creation_onsite.py ===
+2025-11-12 12:54:43,021 - INFO - Initializing Chrome WebDriver
+2025-11-12 12:54:45,939 - INFO - Opened URL: https://app-qa.unv.org/
+2025-11-12 12:54:47,070 - INFO - Found element: Close
+2025-11-12 12:54:47,187 - INFO - Clicked on: Close
+2025-11-12 12:54:48,285 - INFO - Found element: Filters
+2025-11-12 12:54:48,349 - INFO - Clicked on: Filters
+2025-11-12 12:54:48,380 - INFO - Found element: Login button
+2025-11-12 12:54:48,441 - INFO - Clicked on: Login button
+2025-11-12 12:54:51,271 - INFO - Found element: Email field
+2025-11-12 12:54:51,347 - INFO - Typed into Email field: host_entity_25@yopmail.com
+2025-11-12 12:54:51,359 - INFO - Found element: Password field
+2025-11-12 12:54:51,398 - INFO - Typed into Password field: Test1234
+2025-11-12 12:54:51,408 - INFO - Found element: Next button
+2025-11-12 12:54:51,450 - INFO - Clicked on: Next button
+2025-11-12 12:54:51,450 - INFO - Login flow executed successfully.
+2025-11-12 12:54:54,002 - INFO - Found element: DoA button
+2025-11-12 12:54:54,102 - INFO - Clicked on: DoA button
+2025-11-12 12:54:55,139 - INFO - Found element: New Assignment button
+2025-11-12 12:54:55,175 - INFO - Clicked on: New Assignment button
+2025-11-12 12:54:56,311 - INFO - Found element: Press Onsite
+2025-11-12 12:54:56,347 - INFO - Found element: Empty form button
+2025-11-12 12:54:56,547 - INFO - Clicked on: Empty form button
+2025-11-12 12:54:56,560 - INFO - Found element: Title field
+2025-11-12 12:54:56,662 - INFO - Typed into Title field: tizVYieKeY
+2025-11-12 12:54:56,676 - INFO - Found element: Country dropdown
+2025-11-12 12:54:56,775 - INFO - Clicked on: Country dropdown
+2025-11-12 12:54:57,300 - INFO - Found element: Country Armenia
+2025-11-12 12:54:57,412 - INFO - Clicked on: Country Armenia
+2025-11-12 12:54:57,431 - INFO - Found element: Volunteer Category dropdown
+2025-11-12 12:54:57,562 - INFO - Clicked on: Volunteer Category dropdown
+2025-11-12 12:54:58,089 - INFO - Found element: Volunteer Category
+2025-11-12 12:54:58,210 - INFO - Clicked on: Volunteer Category
+2025-11-12 12:54:58,247 - INFO - Found element: Volunteer Category
+2025-11-12 12:54:58,288 - INFO - Clicked on: Volunteer Category
+2025-11-12 12:54:58,311 - INFO - Found element: Number of assignments
+2025-11-12 12:54:58,427 - INFO - Typed into Number of assignments: 1
+2025-11-12 12:54:58,450 - INFO - Found element: Start date calendar
+2025-11-12 12:54:58,549 - INFO - Clicked on: Start date calendar
+2025-11-12 12:54:59,108 - INFO - Found element: Start date
+2025-11-12 12:54:59,227 - INFO - Clicked on: Start date
+2025-11-12 12:54:59,242 - INFO - Found element: Duration in months
+2025-11-12 12:54:59,323 - INFO - Typed into Duration in months: 1
+2025-11-12 12:54:59,338 - INFO - Found element: SDG dropdown
+2025-11-12 12:54:59,437 - INFO - Clicked on: SDG dropdown
+2025-11-12 12:54:59,967 - INFO - Found element: SDG Life below water
+2025-11-12 12:55:00,100 - INFO - Clicked on: SDG Life below water
+2025-11-12 12:55:00,148 - INFO - Found element: Assignment context
+2025-11-12 12:55:00,334 - INFO - Typed into Assignment context: tizVYieKeY
+2025-11-12 12:55:00,356 - INFO - Found element: Task description
+2025-11-12 12:55:00,543 - INFO - Typed into Task description: tizVYieKeY
+2025-11-12 12:55:00,559 - INFO - Found element: Areas of Educational Specialization
+2025-11-12 12:55:00,755 - INFO - Typed into Areas of Educational Specialization: tizVYieKeY
+2025-11-12 12:55:00,800 - INFO - Found element: Relevant experience required
+2025-11-12 12:55:00,912 - INFO - Typed into Relevant experience required: 1
+2025-11-12 12:55:00,930 - INFO - Found element: Required skills and experience
+2025-11-12 12:55:01,110 - INFO - Typed into Required skills and experience: tizVYieKeY
+2025-11-12 12:55:01,125 - INFO - Found element: Area of expertise
+2025-11-12 12:55:01,201 - INFO - Clicked on: Area of expertise
+2025-11-12 12:55:01,729 - INFO - Found element: Area of expertise choosing
+2025-11-12 12:55:01,838 - INFO - Clicked on: Area of expertise choosing
+2025-11-12 12:55:01,854 - INFO - Found element: Required_education /dropdown/
+2025-11-12 12:55:01,889 - INFO - Clicked on: Required_education /dropdown/
+2025-11-12 12:55:02,463 - INFO - Found element: Required_education
+2025-11-12 12:55:02,573 - INFO - Clicked on: Required_education
+2025-11-12 12:55:02,588 - INFO - Found element: Required_education
+2025-11-12 12:55:02,625 - INFO - Clicked on: Required_education
+2025-11-12 12:55:02,638 - INFO - Found element: Add language button
+2025-11-12 12:55:02,707 - INFO - Clicked on: Add language button
+2025-11-12 12:55:02,750 - INFO - Found element: Language dropdown
+2025-11-12 12:55:03,807 - ERROR - Failed to click on Language dropdown | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (939, 301). Other element would receive the click: <div class="p-dropdown-trigger" aria-hidden="true">...</div>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:55:03,833 - INFO - Found element: Language dropdown
+2025-11-12 12:55:03,869 - INFO - Clicked on: Language dropdown
+2025-11-12 12:55:04,408 - INFO - Found element: Language Armenian W
+2025-11-12 12:55:04,475 - INFO - Clicked on: Language Armenian W
+2025-11-12 12:55:04,490 - INFO - Found element: Language level dropdown
+2025-11-12 12:55:04,535 - INFO - Clicked on: Language level dropdown
+2025-11-12 12:55:05,076 - INFO - Found element: Language level Basic
+2025-11-12 12:55:05,143 - INFO - Clicked on: Language level Basic
+2025-11-12 12:55:05,159 - INFO - Found element: Submit language button
+2025-11-12 12:55:05,256 - INFO - Clicked on: Submit language button
+2025-11-12 12:55:05,297 - INFO - Found element: Continue
+2025-11-12 12:55:05,508 - INFO - Clicked on: Continue
+2025-11-12 12:55:05,522 - INFO - Found element: Competencies and values
+2025-11-12 12:55:05,649 - INFO - Typed into Competencies and values: tizVYieKeY
+2025-11-12 12:55:05,696 - INFO - Found element: Living conditions and other remarks
+2025-11-12 12:55:05,876 - INFO - Typed into Living conditions and other remarks: tizVYieKeY
+2025-11-12 12:55:05,894 - INFO - Found element: Onsite assignments New
+2025-11-12 12:55:05,962 - INFO - Clicked on: Onsite assignments New
+2025-11-12 12:55:05,980 - INFO - Found element: Duty station
+2025-11-12 12:55:07,018 - ERROR - Failed to click on Duty station | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (1267, 400). Other element would receive the click: <label class="p-dropdown-label p-inputtext p-placeholder">...</label>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:55:07,028 - INFO - Found element: Duty station
+2025-11-12 12:55:07,056 - INFO - Clicked on: Duty station
+2025-11-12 12:55:07,583 - INFO - Found element: Duty station choose
+2025-11-12 12:55:07,637 - INFO - Clicked on: Duty station choose
+2025-11-12 12:55:07,653 - INFO - Found element: UN Volunteer reports to
+2025-11-12 12:55:07,698 - INFO - Typed into UN Volunteer reports to: tizVYieKeY
+2025-11-12 12:55:07,710 - INFO - Found element: Hiring manager for this assignment /dropdown/
+2025-11-12 12:55:07,745 - INFO - Clicked on: Hiring manager for this assignment /dropdown/
+2025-11-12 12:55:08,276 - INFO - Found element: Hiring manager for this assignment
+2025-11-12 12:55:08,338 - INFO - Clicked on: Hiring manager for this assignment
+2025-11-12 12:55:08,354 - INFO - Found element: Supervisor /dropdown/
+2025-11-12 12:55:08,386 - INFO - Clicked on: Supervisor /dropdown/
+2025-11-12 12:55:08,909 - INFO - Found element: Supervisor
+2025-11-12 12:55:08,951 - INFO - Clicked on: Supervisor
+2025-11-12 12:55:08,964 - INFO - Found element: Add assignment
+2025-11-12 12:55:09,066 - INFO - Clicked on: Add assignment
+2025-11-12 12:55:09,101 - INFO - Found element: Continue
+2025-11-12 12:55:09,474 - INFO - Clicked on: Continue
+2025-11-12 12:55:10,526 - INFO - Found element: Fully Funded
+2025-11-12 12:55:10,565 - INFO - Clicked on: Fully Funded
+2025-11-12 12:55:10,580 - INFO - Found element: Checkbox
+2025-11-12 12:55:10,627 - INFO - Clicked on: Checkbox
+2025-11-12 12:55:10,639 - INFO - Found element: Submit to UNV
+2025-11-12 12:55:10,678 - INFO - Clicked on: Submit to UNV
+2025-11-12 12:55:11,205 - INFO - Found element: Complete button
+2025-11-12 12:55:11,246 - INFO - Clicked on: Complete button
+2025-11-12 12:55:17,407 - INFO - Found element: Header title
+2025-11-12 12:55:17,416 - INFO - Test 'test_doa_creation_onsite' completed successfully.
+2025-11-12 12:55:17,417 - INFO - Quitting Chrome WebDriver
+2025-11-12 12:55:19,713 - INFO - === Finished test file: test_doa_creation_onsite.py ===

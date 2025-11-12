@@ -1,0 +1,302 @@
+2025-11-12 12:46:32,141 - INFO - === Starting test file: test_doa_creation_online_template.py ===
+2025-11-12 12:46:32,142 - INFO - Initializing Chrome WebDriver
+2025-11-12 12:46:34,696 - INFO - Opened URL: https://app-qa.unv.org/
+2025-11-12 12:46:35,737 - INFO - Found element: Close
+2025-11-12 12:46:35,776 - INFO - Clicked on: Close
+2025-11-12 12:46:36,679 - INFO - Found element: Filters
+2025-11-12 12:46:36,731 - INFO - Clicked on: Filters
+2025-11-12 12:46:36,763 - INFO - Found element: Login button
+2025-11-12 12:46:36,817 - INFO - Clicked on: Login button
+2025-11-12 12:46:38,945 - INFO - Found element: Email field
+2025-11-12 12:46:39,022 - INFO - Typed into Email field: host_entity_25@yopmail.com
+2025-11-12 12:46:39,036 - INFO - Found element: Password field
+2025-11-12 12:46:39,080 - INFO - Typed into Password field: Test1234
+2025-11-12 12:46:39,092 - INFO - Found element: Next button
+2025-11-12 12:46:39,145 - INFO - Clicked on: Next button
+2025-11-12 12:46:39,145 - INFO - Login flow executed successfully.
+2025-11-12 12:46:42,605 - INFO - Found element: DoA button
+2025-11-12 12:46:42,663 - INFO - Clicked on: DoA button
+2025-11-12 12:46:44,048 - INFO - Found element: New Assignment button
+2025-11-12 12:46:44,088 - INFO - Clicked on: New Assignment button
+2025-11-12 12:46:45,173 - INFO - Found element: Online button
+2025-11-12 12:46:45,569 - INFO - Found element: Empty form button
+2025-11-12 12:46:45,604 - INFO - Found element: Title field
+2025-11-12 12:46:45,720 - INFO - Typed into Title field: BAtFuTow
+2025-11-12 12:46:45,734 - INFO - Found element: Mission edit icon
+2025-11-12 12:46:45,802 - INFO - Clicked on: Mission edit icon
+2025-11-12 12:46:45,816 - INFO - Found element: Mission textarea
+2025-11-12 12:46:45,913 - INFO - Typed into Mission textarea: BAtFuTow
+2025-11-12 12:46:45,927 - INFO - Found element: Mission save icon
+2025-11-12 12:46:45,965 - INFO - Clicked on: Mission save icon
+2025-11-12 12:46:45,978 - INFO - Found element: Task type dropdown
+2025-11-12 12:46:46,027 - INFO - Clicked on: Task type dropdown
+2025-11-12 12:46:46,552 - INFO - Found element: Art and Design option
+2025-11-12 12:46:46,642 - INFO - Clicked on: Art and Design option
+2025-11-12 12:46:46,659 - INFO - Found element: Task description
+2025-11-12 12:46:46,765 - INFO - Typed into Task description: BAtFuTow
+2025-11-12 12:46:46,802 - INFO - Found element: Duration input
+2025-11-12 12:46:46,943 - INFO - Typed into Duration input: 1
+2025-11-12 12:46:46,978 - INFO - Found element: Hours dropdown
+2025-11-12 12:46:47,040 - INFO - Clicked on: Hours dropdown
+2025-11-12 12:46:47,607 - INFO - Found element: 11-15 hours option
+2025-11-12 12:46:47,687 - INFO - Clicked on: 11-15 hours option
+2025-11-12 12:46:47,703 - INFO - Found element: Assignment context
+2025-11-12 12:46:47,790 - INFO - Typed into Assignment context: BAtFuTow
+2025-11-12 12:46:47,817 - INFO - Found element: Number of assignments
+2025-11-12 12:46:47,918 - INFO - Typed into Number of assignments: 1
+2025-11-12 12:46:47,935 - INFO - Found element: Country dropdown
+2025-11-12 12:46:48,002 - INFO - Clicked on: Country dropdown
+2025-11-12 12:46:48,531 - INFO - Found element: Country Armenia
+2025-11-12 12:46:48,592 - INFO - Clicked on: Country Armenia
+2025-11-12 12:46:48,607 - INFO - Found element: Skills field
+2025-11-12 12:46:48,727 - INFO - Typed into Skills field: BAtFuTow
+2025-11-12 12:46:48,775 - INFO - Found element: Add language button
+2025-11-12 12:46:48,839 - INFO - Clicked on: Add language button
+2025-11-12 12:46:48,853 - INFO - Found element: Language dropdown
+2025-11-12 12:46:49,929 - ERROR - Failed to click on Language dropdown | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (940, 313). Other element would receive the click: <div class="p-col-6">...</div>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:46:49,953 - INFO - Found element: Language dropdown
+2025-11-12 12:46:49,987 - INFO - Clicked on: Language dropdown
+2025-11-12 12:46:50,520 - INFO - Found element: Language Armenian W
+2025-11-12 12:46:50,587 - INFO - Clicked on: Language Armenian W
+2025-11-12 12:46:50,603 - INFO - Found element: Language level dropdown
+2025-11-12 12:46:50,645 - INFO - Clicked on: Language level dropdown
+2025-11-12 12:46:51,194 - INFO - Found element: Language level Basic
+2025-11-12 12:46:51,253 - INFO - Clicked on: Language level Basic
+2025-11-12 12:46:51,267 - INFO - Found element: Submit language button
+2025-11-12 12:46:51,348 - INFO - Clicked on: Submit language button
+2025-11-12 12:46:51,388 - INFO - Found element: SDG dropdown
+2025-11-12 12:46:51,550 - INFO - Clicked on: SDG dropdown
+2025-11-12 12:46:52,075 - INFO - Found element: SDG Life below water
+2025-11-12 12:46:52,155 - INFO - Clicked on: SDG Life below water
+2025-11-12 12:46:52,171 - INFO - Found element: New online assignment button
+2025-11-12 12:46:52,228 - INFO - Clicked on: New online assignment button
+2025-11-12 12:46:52,264 - INFO - Found element: Expertise dropdown
+2025-11-12 12:46:53,337 - ERROR - Failed to click on Expertise dropdown | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (1267, 306). Other element would receive the click: <div id="primaryTask" class="p-dropdown p-component">...</div>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:46:53,352 - INFO - Found element: Expertise dropdown
+2025-11-12 12:46:53,379 - INFO - Clicked on: Expertise dropdown
+2025-11-12 12:46:53,440 - INFO - Found element: Expertise Arts and Design
+2025-11-12 12:46:53,496 - INFO - Clicked on: Expertise Arts and Design
+2025-11-12 12:46:53,512 - INFO - Found element: Additional expertise dropdown
+2025-11-12 12:46:53,793 - INFO - Clicked on: Additional expertise dropdown
+2025-11-12 12:46:54,335 - INFO - Found element: Additional expertise Education
+2025-11-12 12:46:54,372 - INFO - Clicked on: Additional expertise Education
+2025-11-12 12:46:54,384 - INFO - Found element: Hiring manager dropdown
+2025-11-12 12:46:54,674 - INFO - Clicked on: Hiring manager dropdown
+2025-11-12 12:46:55,208 - INFO - Found element: Host entity email
+2025-11-12 12:46:55,255 - INFO - Clicked on: Host entity email
+2025-11-12 12:46:55,270 - INFO - Found element: Continue button
+2025-11-12 12:46:55,328 - INFO - Clicked on: Continue button
+2025-11-12 12:46:55,354 - INFO - Found element: Submit button
+2025-11-12 12:46:55,531 - INFO - Clicked on: Submit button
+2025-11-12 12:46:55,553 - INFO - Found element: Complete button
+2025-11-12 12:46:55,620 - INFO - Clicked on: Complete button
+2025-11-12 12:46:59,203 - INFO - Found element: Header title
+2025-11-12 12:46:59,213 - INFO - Assignment displayed: Description of assignment (DoA) details
+2025-11-12 12:46:59,213 - INFO - ===== TEST ENDS =====
+2025-11-12 12:46:59,213 - INFO - Test 'test_doa_creation_online_template' completed successfully.
+2025-11-12 12:46:59,213 - INFO - Quitting Chrome WebDriver
+2025-11-12 12:47:01,517 - INFO - === Finished test file: test_doa_creation_online_template.py ===
+2025-11-12 12:54:11,163 - INFO - === Starting test file: test_doa_creation_online_template.py ===
+2025-11-12 12:54:11,163 - INFO - Initializing Chrome WebDriver
+2025-11-12 12:54:14,620 - INFO - Opened URL: https://app-qa.unv.org/
+2025-11-12 12:54:16,176 - INFO - Found element: Close
+2025-11-12 12:54:16,224 - INFO - Clicked on: Close
+2025-11-12 12:54:17,250 - INFO - Found element: Filters
+2025-11-12 12:54:17,321 - INFO - Clicked on: Filters
+2025-11-12 12:54:17,340 - INFO - Found element: Login button
+2025-11-12 12:54:17,379 - INFO - Clicked on: Login button
+2025-11-12 12:54:20,838 - INFO - Found element: Email field
+2025-11-12 12:54:20,917 - INFO - Typed into Email field: host_entity_25@yopmail.com
+2025-11-12 12:54:20,929 - INFO - Found element: Password field
+2025-11-12 12:54:20,969 - INFO - Typed into Password field: Test1234
+2025-11-12 12:54:20,980 - INFO - Found element: Next button
+2025-11-12 12:54:21,031 - INFO - Clicked on: Next button
+2025-11-12 12:54:21,031 - INFO - Login flow executed successfully.
+2025-11-12 12:54:24,098 - INFO - Found element: DoA button
+2025-11-12 12:54:24,180 - INFO - Clicked on: DoA button
+2025-11-12 12:54:25,208 - INFO - Found element: New Assignment button
+2025-11-12 12:54:25,247 - INFO - Clicked on: New Assignment button
+2025-11-12 12:54:26,276 - INFO - Found element: Online button
+2025-11-12 12:54:26,709 - INFO - Found element: Empty form button
+2025-11-12 12:54:26,737 - INFO - Found element: Title field
+2025-11-12 12:54:26,839 - INFO - Typed into Title field: RNuVa
+2025-11-12 12:54:26,853 - INFO - Found element: Mission edit icon
+2025-11-12 12:54:26,922 - INFO - Clicked on: Mission edit icon
+2025-11-12 12:54:26,934 - INFO - Found element: Mission textarea
+2025-11-12 12:54:27,014 - INFO - Typed into Mission textarea: RNuVa
+2025-11-12 12:54:27,030 - INFO - Found element: Mission save icon
+2025-11-12 12:54:27,078 - INFO - Clicked on: Mission save icon
+2025-11-12 12:54:27,093 - INFO - Found element: Task type dropdown
+2025-11-12 12:54:27,129 - INFO - Clicked on: Task type dropdown
+2025-11-12 12:54:27,676 - INFO - Found element: Art and Design option
+2025-11-12 12:54:27,758 - INFO - Clicked on: Art and Design option
+2025-11-12 12:54:27,774 - INFO - Found element: Task description
+2025-11-12 12:54:27,856 - INFO - Typed into Task description: RNuVa
+2025-11-12 12:54:27,886 - INFO - Found element: Duration input
+2025-11-12 12:54:27,982 - INFO - Typed into Duration input: 1
+2025-11-12 12:54:27,996 - INFO - Found element: Hours dropdown
+2025-11-12 12:54:28,057 - INFO - Clicked on: Hours dropdown
+2025-11-12 12:54:28,613 - INFO - Found element: 11-15 hours option
+2025-11-12 12:54:28,687 - INFO - Clicked on: 11-15 hours option
+2025-11-12 12:54:28,703 - INFO - Found element: Assignment context
+2025-11-12 12:54:28,779 - INFO - Typed into Assignment context: RNuVa
+2025-11-12 12:54:28,795 - INFO - Found element: Number of assignments
+2025-11-12 12:54:28,910 - INFO - Typed into Number of assignments: 1
+2025-11-12 12:54:28,925 - INFO - Found element: Country dropdown
+2025-11-12 12:54:28,987 - INFO - Clicked on: Country dropdown
+2025-11-12 12:54:29,518 - INFO - Found element: Country Armenia
+2025-11-12 12:54:29,579 - INFO - Clicked on: Country Armenia
+2025-11-12 12:54:29,595 - INFO - Found element: Skills field
+2025-11-12 12:54:29,693 - INFO - Typed into Skills field: RNuVa
+2025-11-12 12:54:29,710 - INFO - Found element: Add language button
+2025-11-12 12:54:29,775 - INFO - Clicked on: Add language button
+2025-11-12 12:54:29,809 - INFO - Found element: Language dropdown
+2025-11-12 12:54:30,846 - ERROR - Failed to click on Language dropdown | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (940, 306). Other element would receive the click: <div class="p-dropdown-trigger" aria-hidden="true">...</div>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:54:30,866 - INFO - Found element: Language dropdown
+2025-11-12 12:54:30,901 - INFO - Clicked on: Language dropdown
+2025-11-12 12:54:31,440 - INFO - Found element: Language Armenian W
+2025-11-12 12:54:31,503 - INFO - Clicked on: Language Armenian W
+2025-11-12 12:54:31,517 - INFO - Found element: Language level dropdown
+2025-11-12 12:54:31,560 - INFO - Clicked on: Language level dropdown
+2025-11-12 12:54:32,118 - INFO - Found element: Language level Basic
+2025-11-12 12:54:32,188 - INFO - Clicked on: Language level Basic
+2025-11-12 12:54:32,203 - INFO - Found element: Submit language button
+2025-11-12 12:54:32,283 - INFO - Clicked on: Submit language button
+2025-11-12 12:54:32,320 - INFO - Found element: SDG dropdown
+2025-11-12 12:54:32,496 - INFO - Clicked on: SDG dropdown
+2025-11-12 12:54:32,522 - INFO - Found element: SDG Life below water
+2025-11-12 12:54:32,601 - INFO - Clicked on: SDG Life below water
+2025-11-12 12:54:32,619 - INFO - Found element: New online assignment button
+2025-11-12 12:54:32,690 - INFO - Clicked on: New online assignment button
+2025-11-12 12:54:32,709 - INFO - Found element: Expertise dropdown
+2025-11-12 12:54:33,782 - ERROR - Failed to click on Expertise dropdown | Message: element click intercepted: Element <span class="p-dropdown-trigger-icon pi pi-chevron-down p-clickable"></span> is not clickable at point (1252, 313). Other element would receive the click: <div class="p-col-12">...</div>
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f4c0a235
+	0x7ff7f4962650
+	0x7ff7f46f16dd
+	0x7ff7f47524c9
+	0x7ff7f474fe4e
+	0x7ff7f474cd71
+	0x7ff7f474bc10
+	0x7ff7f473d3a8
+	0x7ff7f4772b0a
+	0x7ff7f473cc36
+	0x7ff7f479baba
+	0x7ff7f473b0ed
+	0x7ff7f473bf63
+	0x7ff7f4c35d60
+	0x7ff7f4c2fe8a
+	0x7ff7f4c51005
+	0x7ff7f497d73e
+	0x7ff7f4984e3f
+	0x7ff7f496b7e4
+	0x7ff7f496b99f
+	0x7ff7f4951908
+	0x7ffe1bdb7374
+	0x7ffe1cf5cc91
+
+2025-11-12 12:54:33,805 - INFO - Found element: Expertise dropdown
+2025-11-12 12:54:33,834 - INFO - Clicked on: Expertise dropdown
+2025-11-12 12:54:34,376 - INFO - Found element: Expertise Arts and Design
+2025-11-12 12:54:34,428 - INFO - Clicked on: Expertise Arts and Design
+2025-11-12 12:54:34,447 - INFO - Found element: Additional expertise dropdown
+2025-11-12 12:54:34,722 - INFO - Clicked on: Additional expertise dropdown
+2025-11-12 12:54:35,243 - INFO - Found element: Additional expertise Education
+2025-11-12 12:54:35,279 - INFO - Clicked on: Additional expertise Education
+2025-11-12 12:54:35,293 - INFO - Found element: Hiring manager dropdown
+2025-11-12 12:54:35,593 - INFO - Clicked on: Hiring manager dropdown
+2025-11-12 12:54:36,149 - INFO - Found element: Host entity email
+2025-11-12 12:54:36,202 - INFO - Clicked on: Host entity email
+2025-11-12 12:54:36,213 - INFO - Found element: Continue button
+2025-11-12 12:54:36,272 - INFO - Clicked on: Continue button
+2025-11-12 12:54:36,298 - INFO - Found element: Submit button
+2025-11-12 12:54:36,477 - INFO - Clicked on: Submit button
+2025-11-12 12:54:37,026 - INFO - Found element: Complete button
+2025-11-12 12:54:37,084 - INFO - Clicked on: Complete button
+2025-11-12 12:54:40,694 - INFO - Found element: Header title
+2025-11-12 12:54:40,706 - INFO - Test 'test_doa_creation_online_template' completed successfully.
+2025-11-12 12:54:40,706 - INFO - Quitting Chrome WebDriver
+2025-11-12 12:54:43,015 - INFO - === Finished test file: test_doa_creation_online_template.py ===
